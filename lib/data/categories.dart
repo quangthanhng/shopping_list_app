@@ -17,6 +17,6 @@ const categories = {
     'Convenience',
     Color.fromARGB(255, 191, 0, 255),
   ),
-  Categories.hygiene: Category('Hygiene', Color.fromARGB(255, 149, 0, 255)),
+  Categories.hygiene: Category('Hygiene', Color.fromARGB(255, 162, 115, 195)),
   Categories.other: Category('Other', Color.fromARGB(255, 0, 225, 255)),
 };
